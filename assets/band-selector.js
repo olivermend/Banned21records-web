@@ -24,5 +24,5 @@
       activate(tabs[next].dataset.bandTarget);
     });
   });
-  activate(location.hash==='#auxkalo'?'auxkalo':location.hash==='#moderately-alive'?'moderately':'numbers');
+  activate(location.hash==='#euskorave'?'euskorave':location.hash==='#auxkalo'?'auxkalo':location.hash==='#moderately-alive'?'moderately':'numbers');
 })();
